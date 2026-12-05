@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Лист від Святого Миколая</title>
+  <meta name="description" content="Для Вікусі — лист від Святого Миколая 🎅" />
+  <meta property="og:title" content="Лист від Святого Миколая 🎅" />
+  <meta property="og:description" content="Торкнися листівки ✨" />
+  <meta name="theme-color" content="#0d2b5e" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎅</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lobster&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="stars" aria-hidden="true">
+    <span style="--x:8%;--y:12%;--s:26px;--d:0s"></span>
+    <span style="--x:88%;--y:9%;--s:34px;--d:1.2s"></span>
+    <span style="--x:76%;--y:30%;--s:18px;--d:.6s"></span>
+    <span style="--x:16%;--y:44%;--s:16px;--d:2s"></span>
+    <span style="--x:93%;--y:62%;--s:22px;--d:1.6s"></span>
+    <span style="--x:5%;--y:78%;--s:20px;--d:.3s"></span>
+    <span style="--x:48%;--y:5%;--s:14px;--d:2.4s"></span>
+  </div>
+
+  <main class="stage">
+    <div class="scene" id="scene" role="button" tabindex="0" aria-label="Відкрити листівку">
+      <div class="card" id="card">
+        <!-- inside right page: stays in place -->
+        <div class="page inside-right">
+          <div class="mini-letter">
+            <div class="mini-lines"></div>
+            <div class="seal">М</div>
+            <p class="mini-to">для Вікусі</p>
+          </div>
+        </div>
+
+        <!-- cover: front + back, flips around the left edge -->
+        <div class="cover">
+          <div class="face front">
+            <div class="front-frame">
+              <img src="assets/mykolai.jpg" alt="Святий Миколай" />
+              <h1>З Днем Святого Миколая!</h1>
+            </div>
+          </div>
+          <div class="face back page">
+            <div class="ornament">✦ ❄ ✦</div>
+            <p class="back-date">6 грудня</p>
+            <p class="back-text">Дива трапляються з тими, хто в них вірить</p>
+            <div class="ornament">❄</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="hint" id="hint">Торкнися листівки ✨</p>
+  </main>
+
+  <div class="letter-wrap" id="letterWrap" aria-hidden="true">
+    <article class="letter" id="letter">
+      <button class="close" id="close" aria-label="Закрити">✕</button>
+      <div class="letter-body" id="letterBody"></div>
+    </article>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <template id="letterText">Дорога Вікусю!
+
+Пише тобі цього листа твій Святий Миколай.
+
+Цього року ти була дуже чемною, тому заслуговуєш на найкращий подарунок! І оскільки ти вже озвучила свої бажання, вони обов’язково здійсняться.
+
+Але є одна проблема: цього року Нова пошта затримує доставку. І, як не дивно, це стало вузьким місцем у моїй роботі, адже я теж користуюся послугами Нової пошти.
+
+Так-так, ти могла й не здогадуватися, але я не можу доставити всім подарунки саме 6 грудня. У мене дуже багато посередників у кожному містечку, тому твій основний подаруночок трішки затримується.
+
+Тобі варто буде щодня заглядати під ліжко та шукати його.
+
+А наразі, щоб ти не засмучувалася, маленький презент уже лежить під ліжком. Тож неодмінно зазирни туди!
+
+З найкращими побажаннями,
+твій Святий Миколай 🎅</template>
+
+  <script src="main.js"></script>
+</body>
+</html>
