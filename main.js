@@ -232,7 +232,8 @@
     fitOpenSpread();
     celebrate();
     card.classList.add('open');
-    setTimeout(showLetter, reduceMotion ? 350 : 1550);
+    // cover takes 1.4s to open, then ~3s to read the left page before the letter comes out
+    setTimeout(showLetter, reduceMotion ? 2500 : 4500);
   }
 
   function showLetter() {
